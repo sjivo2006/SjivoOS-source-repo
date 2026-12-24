@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SjivoOS</string>
+    <string name="app_tagline">v0.2 beta · stworzył SJIVO</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Start</string>
+    <string name="nav_spec">Specyfikacja</string>
+    <string name="nav_virtualization">Silnik</string>
+    <string name="nav_profiles">Profile</string>
+    <string name="nav_images">Pliki</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <!-- Actions -->
+    <string name="action_launch_os">Uruchom SjivoOS</string>
+    <string name="action_stop_os">Zakończ sesję</string>
+    <string name="action_scan_hardware">Skanuj sprzęt</string>
+    <string name="action_apply_profile">Zastosuj profil</string>
+    <string name="action_create_profile">Nowy profil</string>
+    <string name="action_import_ipsw">Importuj IPSW</string>
+    <string name="action_import_ipa">Importuj IPA</string>
+    <string name="action_close">Zamknij</string>
+    <string name="action_save">Zapisz</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_delete">Usuń</string>
+    <string name="action_copy_log">Kopiuj logi</string>
+    <string name="action_clear_log">Wyczyść</string>
+    <string name="action_screenshot">Zrzut ekranu</string>
+    <string name="action_control_center">Centrum sterowania</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_hero_title">SjivoOS v0.2 beta</string>
+    <string name="dashboard_hero_subtitle">Eksperymentalne środowisko iOS na ARM64 · SJIVO</string>
+    <string name="dashboard_host_telemetry">Telemetria hosta</string>
+    <string name="dashboard_active_profile">Aktywny profil sprzętowy</string>
+    <string name="dashboard_quick_actions">Szybkie akcje</string>
+    <string name="dashboard_recent_logs">Dziennik zdarzeń</string>
+
+    <!-- Virtualization -->
+    <string name="virt_title">Silnik wirtualizacji</string>
+    <string name="virt_mode_label">Tryb wykonania ARM64</string>
+    <string name="virt_gpu_label">Potok graficzny Metal → Vulkan</string>
+    <string name="virt_memory_label">Arena pamięci współdzielonej XNU</string>
+    <string name="virt_cpu_affinity">Przydział rdzeni big.LITTLE</string>
+    <string name="virt_probes_title">Gotowość sprzętu do EL2 / KVM</string>
+    <string name="virt_console_title">Konsola diagnostyczna (dmesg)</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">Profile Kirin i ARM64</string>
+    <string name="profiles_subtitle">Dedykowana optymalizacja dla Huawei P50 Pro oraz P40 Pro</string>
+    <string name="profiles_badge_active">Aktywny</string>
+    <string name="profiles_badge_detected">Wykryte urządzenie</string>
+    <string name="profiles_badge_kirin">HiSilicon Kirin</string>
+
+    <!-- Images -->
+    <string name="images_title">Obrazy IPSW i aplikacje IPA</string>
+    <string name="images_subtitle">Lokalny potok fwprep oraz instalacja niezaszyfrowanych pakietów IPA</string>
+    <string name="images_empty_ipsw">Brak zaimportowanych obrazów IPSW</string>
+    <string name="images_empty_ipsw_tip">Wybierz oficjalny plik .ipsw z pamięci urządzenia, aby obliczyć sumę SHA-256 i przygotować środowisko.</string>
+    <string name="images_empty_ipa">Brak pakietów IPA</string>
+    <string name="images_empty_ipa_tip">Zaimportuj niezaszyfrowany plik .ipa, aby sprawdzić jego manifest i dodać go do kolejki SpringBoard.</string>
+    <string name="images_catalog_title">Zalecane obrazy referencyjne</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ustawienia SjivoOS</string>
+    <string name="settings_language_group">Język</string>
+    <string name="settings_display_group">Ekran i odświeżanie</string>
+    <string name="settings_integration_group">Integracja z Androidem</string>
+    <string name="settings_hardware_group">Urządzenia peryferyjne i Kirin</string>
+    <string name="settings_about_group">O projekcie SjivoOS</string>
+    <string name="settings_about_desc">SjivoOS v0.2 beta — stworzył SJIVO (TikTok: @sjivo2006.techtok). Projekt bazuje na architekturze open-source tiann/iDroid (GPL-3.0-or-later), z własną nazwą, pakietem (com.aistudio.sjivoos.krmvxa) oraz ikoną zgodnie z TRADEMARKS.md. Nie zawiera żadnego oprogramowania ani kodu Apple.</string>
+    <string name="creator_label">Stworzył: SJIVO</string>
+    <string name="tiktok_handle">@sjivo2006.techtok</string>
+    <string name="tiktok_url">https://www.tiktok.com/@sjivo2006.techtok</string>
+
+    <!-- Session Console -->
+    <string name="session_boot_title">Inicjalizacja sjikernel</string>
+    <string name="session_preview_badge">Tryb podglądu środowiska · Bez pliku IPSW</string>
+    <string name="session_hud_exit">Wyjdź do panelu</string>
+    <string name="session_screenshot_taken">Zapisano zrzut sesji w dzienniku</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_sjivo_logo">Logo SjivoOS</string>
+    <string name="cd_hero_banner">Ilustracja architektury ARM64 SjivoOS</string>
+    <string name="cd_kirin_p50">Procesor HiSilicon Kirin 9000 dla Huawei P50 Pro</string>
+    <string name="cd_kirin_p40">Procesor HiSilicon Kirin 990 5G dla Huawei P40 Pro</string>
+    <string name="cd_springboard_bg">Tapeta środowiska SjivoOS</string>
+</resources>

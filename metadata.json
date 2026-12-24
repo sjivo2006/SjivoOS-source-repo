@@ -1,0 +1,6 @@
+{
+  "name": "SjivoOS",
+  "description": "SjivoOS v0.1 beta (stworzył SJIVO · TikTok: @sjivo2006.techtok) — środowisko uruchamiania natywnego iOS na Androidzie na bazie tiann/iDroid z pełnym wsparciem dla Huawei P50 Pro (Kirin 9000) oraz P40 Pro (Kirin 990 5G).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
